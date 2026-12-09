@@ -1,30 +1,33 @@
-¡Hola! Soy Camilo Castrillón
+# ¡Hola! Soy Camilo Castrillón
 
-Analista de datos en formación. Estoy avanzando del mercadeo e innovación al análisis de datos
+**Analista de datos junior**
 
-Soy profesional en Mercadeo con Máster en Data Analytics (Pontia.Tech, 2026). Vengo del mundo de la investigación de mercados y la innovación empresarial, donde ya trabajaba con recolección, estandarización e interpretación de datos y ahora estoy sumando las herramientas técnicas para convertir esa experiencia en análisis de datos profesional.
+Soy profesional en Marketing con Máster en Data Analytics (PontIA, 2026). Vengo de la investigación de mercados y la innovación empresarial, donde ya trabajaba con recolección, estandarización e interpretación de datos. Ahora combino esa experiencia con herramientas técnicas para hacer análisis de datos profesional.
 
-Busco mi primera posición como Data Analyst junior, donde pueda aportar pensamiento analítico, orientación a resultados y capacidad de aprendizaje rápido.
+Busco mi primer puesto o prácticas como Data Analyst o Marketing Analyst.
 
-Stack tecnológico
+## Stack técnico
+- **Lenguajes y análisis:** Python (pandas, NumPy), SQL
+- **Visualización:** Power BI, Tableau, Seaborn, Matplotlib, Plotly
+- **Hojas de cálculo:** Excel (Power Query, Power Pivot)
+- **Entornos:** Google Colab, GitHub
 
-| Python · Pandas · SQL · Power Query · Power Pivot · Excel · Power BI · Tableau |
+## Proyectos
+- [Análisis de coches de segunda mano](https://github.com/camilocastrillon369/Python-Colab-Coches-segunda-mano): análisis exploratorio con Python en Google Colab (NumPy, pandas, Seaborn, Matplotlib y Plotly).
+- [Space BANG](https://space-bang.com/) / [Academia BANG](https://academiabang.com/): certificación de innovación basada en un juego para activar la creatividad, desarrollada en mi etapa como analista de innovación en la Universidad CUN.
 
-Experiencia relevante
+## Experiencia
+- **Analista de innovación empresarial (Universidad CUN):** propuestas de innovación, testeo y mejora continua de MVP, gestión de proyectos de innovación educativa.
+- **Becario de marketing (Servientrega):** investigación de mercados, benchmarking, análisis de datos y presentación de resultados.
 
-Analista de innovación empresarial — investigación y desarrollo de propuestas de innovación, testeo y mejora continua de MVPs, gestión de proyectos de innovación educativa.
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/camilo-castrillon-betancourt/)
 
-Becario de mercadeo — investigación de mercados y benchmarking, análisis e interpretación de datos recolectados, presentación estadística de hallazgos a áreas interesadas.
 
-Actualmente sigo aprendiendo
 
-Estoy consolidando SQL, Python y Power BI a través de proyectos prácticos aplicados a casos de negocio reales, con foco en construir un portafolio de análisis de principio a fin (datos → limpieza → análisis → visualización → conclusiones).
 
-Cómo trabajo
 
--Pensamiento analítico orientado a resultados
 
--Aprendizaje rápido y autogestionado
 
--Trabajo en equipo y comunicación de hallazgos a audiencias no técnicas
+
 
